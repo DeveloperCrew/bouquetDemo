@@ -1,0 +1,37 @@
+.site-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 1fr auto;
+  min-height: 100dvh;
+}
+
+/* Give the picker the space left after the footer wraps on small screens. */
+.site-shell:has(.pick) {
+  height: 100dvh;
+  grid-template-rows: minmax(460px, 1fr) auto;
+}
+
+.site-shell .pick {
+  height: 100%;
+}
+
+.site-footer {
+  padding: 0 12px calc(12px + env(safe-area-inset-bottom, 0px));
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #754b50;
+}
+
+@media (max-width: 459px) {
+  .site-footer span {
+    display: block;
+  }
+}
+
+.site-footer a {
+  color: var(--wine);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

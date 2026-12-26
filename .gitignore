@@ -1,0 +1,46 @@
+# Dependencies and local package caches
+node_modules/
+.npm/
+
+# Next.js and TypeScript build output
+.next/
+out/
+dist/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Cloudflare Workers, Wrangler and OpenNext generated files
+# Keep wrangler.jsonc, wrangler.toml and open-next.config.ts in Git.
+.wrangler/
+.open-next/
+.mf/
+
+# Local secrets and environment overrides
+.env*
+!.env.example
+.dev.vars*
+!.dev.vars.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local card storage and the original site backup
+.data/
+
+# Test output, caches and logs
+coverage/
+playwright-report/
+test-results/
+.cache/
+.turbo/
+*.log
+
+# Local editor and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
